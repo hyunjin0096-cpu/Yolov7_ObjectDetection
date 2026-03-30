@@ -1,5 +1,6 @@
 # Inference for ONNX model
 # Checked on 2025. 04. 02 by Prof. Kim
+# checked on 2026. 03. 30 by hyunjin0096
 
 import cv2
 import tensorflow as tf
